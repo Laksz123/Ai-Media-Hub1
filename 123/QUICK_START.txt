@@ -1,0 +1,165 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║              AI MEDIA HUB TELEGRAM BOT - QUICK START                     ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+📋 SETUP IN 3 STEPS:
+
+1. Get Telegram Bot Token
+   → Open Telegram, find @BotFather
+   → Send: /newbot
+   → Follow instructions and copy your token
+
+2. Configure .env file
+   → Open .env file
+   → Replace: BOT_TOKEN=your_bot_token_here
+   → With: BOT_TOKEN=1234567890:YourActualTokenHere
+
+3. Run the bot
+   → Open terminal in project folder
+   → Run: python3 -m venv venv
+   → Run: source venv/bin/activate  (Linux/Mac)
+        OR: venv\Scripts\activate     (Windows)
+   → Run: pip install -r requirements.txt
+   → Run: python main.py
+
+✅ VERIFY IT'S WORKING:
+   → Bot console shows: "Bot started successfully"
+   → Open your bot in Telegram
+   → Send: /start
+   → Should see language selection
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎯 FEATURES:
+
+💬 TEXT GENERATION
+   • Models: GPT-4o, Claude 3.5, Gemini 2.5
+   • 16 AI specialist roles
+   • Conversation context maintained
+
+🖼 IMAGE GENERATION
+   • Models: Flux, SDXL, DreamShaper
+   • 6 artistic styles
+   • Animated progress bars
+
+🎬 VIDEO GENERATION
+   • Models: Sora, Kling, Runway
+   • Customizable length & quality
+   • Progress tracking
+
+🎵 MUSIC GENERATION
+   • Models: Suno, Udio, MusicGen
+   • 7 music genres
+   • Adjustable track length
+
+👤 USER PROFILE
+   • Settings management
+   • Generation history
+   • Language switching (RU/EN)
+
+═══════════════════════════════════════════════════════════════════════════
+
+🏗️ PROJECT STRUCTURE:
+
+bot/
+├── handlers/       → Command handlers for each feature
+├── services/       → API integrations (OpenRouter, KIE)
+├── database/       → Supabase database client
+├── utils/          → Keyboards and localization
+└── locales/        → Russian and English translations
+
+main.py             → Bot entry point
+requirements.txt    → Python dependencies
+.env                → Configuration (CONFIGURE THIS!)
+
+═══════════════════════════════════════════════════════════════════════════
+
+🔧 TROUBLESHOOTING:
+
+❌ Bot doesn't start?
+   → Check BOT_TOKEN in .env
+   → Verify Python 3.12+ installed
+   → Run: pip install -r requirements.txt
+
+❌ Import errors?
+   → Activate virtual environment first
+   → Run: source venv/bin/activate
+
+❌ Database errors?
+   → Check SUPABASE_URL and SUPABASE_ANON_KEY in .env
+   → Database already configured, should work out of the box
+
+❌ API errors?
+   → OpenRouter and KIE keys are pre-configured
+   → If you see API errors, keys may need refresh
+
+═══════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION:
+
+• README.md    → Full technical documentation
+• SETUP.md     → Detailed setup instructions
+• TESTING.md   → Complete testing guide
+• .env.example → Environment variables reference
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 QUICK COMMANDS:
+
+# Create virtual environment
+python3 -m venv venv
+
+# Activate (Linux/Mac)
+source venv/bin/activate
+
+# Activate (Windows)
+venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run bot
+python main.py
+
+# Use startup script (Linux/Mac only)
+chmod +x start.sh
+./start.sh
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 TIPS:
+
+• All settings are saved per user in Supabase
+• Progress bars show real-time generation status
+• Language preference persists across sessions
+• Generation history stored in database
+• Each user has isolated data
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎓 NEXT STEPS AFTER SETUP:
+
+1. Test language selection (RU/EN)
+2. Try text generation with different AI roles
+3. Generate an image with various styles
+4. Create a video and observe progress bar
+5. Generate music with different genres
+6. Check your profile and generation history
+
+═══════════════════════════════════════════════════════════════════════════
+
+⚡ IMPORTANT NOTES:
+
+• BOT_TOKEN must be set or bot won't start
+• All API keys are pre-configured
+• Database schema already deployed to Supabase
+• Progress bar uses colored blocks: 🟥 → 🟨 → 🟩
+• KIE API calls are currently placeholders
+
+═══════════════════════════════════════════════════════════════════════════
+
+For detailed information, see README.md
+For setup help, see SETUP.md
+For testing guide, see TESTING.md
+
+Happy bot building! 🤖
